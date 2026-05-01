@@ -1,5 +1,5 @@
 gradio 
-langchain  == 1.2.16
+langchain == 1.2.16
 dotenv 
 langchain-groq
 langsmith == 0.7.38
